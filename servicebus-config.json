@@ -1,0 +1,26 @@
+{
+  "UserConfig": {
+    "Namespaces": [
+      {
+        "Name": "sbemulatorns",
+        "Queues": [
+          {
+            "Name": "high",
+            "Properties": {
+              "MaxDeliveryCount": 3
+            }
+          },
+          {
+            "Name": "low",
+            "Properties": {
+              "MaxDeliveryCount": 3
+            }
+          }
+        ]
+      }
+    ],
+    "Logging": {
+      "Type": "File"
+    }
+  }
+}
